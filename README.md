@@ -39,6 +39,8 @@ streamlit run app/app.py
 The BEATs checkpoint (`BEATs_iter3.pt`, about 345 MB) is not stored in Git. Download it from the official BEATs release and
 place it at `models/BEATs_iter3.pt`. The saved change and generalization models and the aggregated embeddings are in `models/`.
 
+Optional: the *Pipeline validation* check on the *Reports & validation* page re-embeds reference recordings. Point it at your copy of the BirdCLEF 2025 `train_soundscapes` folder with the `ECOSOUND_REFERENCE_AUDIO` environment variable (switch on *Developer diagnostics* to see it).
+
 ## Repository layout
 
 | Path | Contents |

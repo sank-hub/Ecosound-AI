@@ -15,6 +15,7 @@ import base64
 import hashlib
 import html
 import io
+import os
 import json
 import re
 import sys
@@ -43,7 +44,7 @@ BEATS_DIR = ROOT / "src" / "embeddings" / "beats_official"
 CHANGE_PATH = M / "ecological_change_detection_model.pkl"
 GEN_PATH = G / "generalization_model.joblib"
 BEATS_PATH = M / "BEATs_iter3.pt"
-THESIS_AUDIO = Path(r"D:\Thesis data\train_soundscapes")
+THESIS_AUDIO = Path(os.environ.get("ECOSOUND_REFERENCE_AUDIO", r"D:\Thesis data\train_soundscapes"))
 
 # --------------------------------------------------------------------------- constants
 SR = 16000                 # BEATs input rate (thesis: librosa.resample -> 16 kHz)
