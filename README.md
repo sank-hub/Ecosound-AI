@@ -66,7 +66,6 @@ Run in this order (they were developed in Google Colab with data on Google Drive
 - Anomaly flags are screening signals, not confirmed ecological events.
 - Scores from dates with fewer than 4 recordings are indicative only; sparsely sampled dates are flagged far more often in the reference data.
 - Analysis covers 0 to 8 kHz, because BEATs operates at 16 kHz.
-- The site split and threshold fitting are still being audited for leakage.
 
 ## References
 
