@@ -713,7 +713,8 @@ def page_overview(models: dict, hist: dict) -> None:
             "- **Alternative detectors.** Across 10 repeated site-wise splits the mean anomaly rate was 4.9% for IsolationForest, 8.8% for Local Outlier Factor "
             "and 12.4% for One-Class SVM. These are rates, not accuracies.\n"
             "- **No ground truth.** No labelled ecological events exist for these data, so results mean *acoustically unusual*, not *ecologically changed*.\n"
-            "- **Open item.** The site split and threshold fitting are still being audited for leakage.")
+            "- **Site split.** No site appears in both training and testing, and the generalization model and its threshold were fitted on training sites only. "
+            "Sites share the same calendar dates, so time is not held out.")
     st.markdown("Go to **Upload & compare** to analyse your own recordings.")
 
 
